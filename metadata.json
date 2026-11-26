@@ -1,0 +1,8 @@
+{
+  "uuid": "wled@publicvoid1337",
+  "name": "WLED Toggle",
+  "description": "Quick settings toggle to switch WLED lights on and off.",
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
+  "settings-schema": "org.gnome.shell.extensions.wled",
+  "url": "https://github.com/publicvoid1337/wled-gnome"
+}
