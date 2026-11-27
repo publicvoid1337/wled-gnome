@@ -1,10 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <schemalist>
   <schema id="org.gnome.shell.extensions.wled" path="/org/gnome/shell/extensions/wled/">
+    <key name="devices" type="a(ss)">
+      <default>[]</default>
+      <summary>WLED devices</summary>
+      <description>List of (name, host) pairs. Host is an IP or hostname, optionally with http:// or https://. An empty name falls back to the name configured on the device.</description>
+    </key>
     <key name="host" type="s">
       <default>''</default>
-      <summary>WLED host</summary>
-      <description>Hostname or IP of the WLED device, e.g. 192.168.1.50 or wled.local. A scheme (http:// or https://) is optional and defaults to http.</description>
+      <summary>Deprecated: single WLED host</summary>
+      <description>Only read once to migrate into "devices".</description>
     </key>
   </schema>
 </schemalist>
